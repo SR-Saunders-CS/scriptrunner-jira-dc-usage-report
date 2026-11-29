@@ -2,6 +2,9 @@
 
 > **Best-effort proof of concept.** Not supported, not maintained, not an official Adaptavist or Atlassian tool. Read-only for Jira. Writes one file (the saved report, see below). No network calls. Results are indicative: verify before acting.
 
+> [!WARNING]
+> **This report is guidance, not a decision.** It shows usage data to help you and each script's owner decide what to archive. It does not tell you what is safe to remove. "Archive candidate" means "worth asking the owner about", not "safe to delete". Always check the results yourself. **Never delete a script unless you are certain it is no longer needed, have checked with its owner, and have followed your company's change and deletion policies.** If in doubt, archive (disable) instead, because that can be undone and deleting cannot.
+
 > **The point:** see which ScriptRunner scripts ran recently on Data Center, so you and each script's owner can make an informed decision about what to archive before converting with the [ScriptRunner Migration Suite](https://docs.adaptavist.com/sms/latest). The report shows data; you decide.
 
 > **For a real analysis of your instance, use the [ScriptRunner Migration Suite](https://docs.adaptavist.com/sms/latest).** Its Analyse and Assess tool shows how each script moves to Cloud; its Migration Agent converts them. It doesn't show which scripts are actually used. That's the gap this report fills, so you don't convert scripts nobody needs.
