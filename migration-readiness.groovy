@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════════
 // ScriptRunner usage report for Jira Data Center
-// https://github.com/SR-Saunders-CS/scriptrunner-jira-dc-to-cloud-readiness
+// https://github.com/SR-Saunders-CS/scriptrunner-jira-dc-usage-report
 // Run from: ScriptRunner Script Console (Jira Data Center)  |  Output: HTML
 // SPDX-License-Identifier: MIT
 // Copyright (c) 2026 Saunders. See LICENSE in the repository.
@@ -92,9 +92,6 @@
 //     These are cosmetic: the script still runs. Click Run.
 //   • Red error text instead of a report: raise an issue on the GitHub repo (best effort,
 //     not Adaptavist Support). Remove script names and other sensitive details first.
-//
-// v1.1.0 (with optional wider Jira readiness checks) is still available as a tag
-// on GitHub.
 // ═══════════════════════════════════════════════════════════════════════════
 
 import com.atlassian.jira.component.ComponentAccessor
@@ -169,7 +166,7 @@ Map<String, String> SR_LISTENER_NAMES = [:]
 // (form option 4 shows it). A run uses one Jira request thread for its whole time.
 int  TIME_BUDGET_MAX_SEC = 1200
 // Where to get help. This is a best-effort project, not covered by Adaptavist Support.
-String SR_HELP = 'raise an issue at https://github.com/SR-Saunders-CS/scriptrunner-jira-dc-to-cloud-readiness/issues (best effort, not Adaptavist Support; remove script names and other sensitive details first)'
+String SR_HELP = 'raise an issue at https://github.com/SR-Saunders-CS/scriptrunner-jira-dc-usage-report/issues (best effort, not Adaptavist Support; remove script names and other sensitive details first)'
 int  TIME_BUDGET_SEC = (FORM_TIME_BUDGET && FORM_TIME_BUDGET > 0) ? Math.min(FORM_TIME_BUDGET as int, TIME_BUDGET_MAX_SEC) : 50
 boolean TIME_BUDGET_CAPPED = FORM_TIME_BUDGET && FORM_TIME_BUDGET > TIME_BUDGET_MAX_SEC
 
