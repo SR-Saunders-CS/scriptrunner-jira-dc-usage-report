@@ -172,7 +172,13 @@ on one node's own address.
 
 ## Limits
 
-- Last run is a file date, so it can be a few minutes after the actual run. Dates are UTC.
+- Last run is a file date, so it can be a few minutes after the actual run.
+- Last-run dates are UTC calendar days. The file date is a raw timestamp with no
+  timezone, and the script converts it to UTC explicitly, so server, Java and Jira
+  timezone settings don't affect it. Far from UTC, a run near local midnight can show
+  as the day before or after.
+- The "Generated" time and the run start/finish times use the server's timezone and
+  show its label.
 - No run counts and no "days it ran".
 - If the shared home was copied or restored without keeping file dates, dates may be
   wrong. Treat a surprising result as a reason to check, not to act.
