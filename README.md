@@ -115,7 +115,9 @@ Each row links to where that script is managed in ScriptRunner admin.
 
 ## Limits
 
-- Last run is the date ScriptRunner last changed the script's usage file. ScriptRunner appears to write it only when the script runs (not confirmed in ScriptRunner's documentation), so treat it as the last run, give or take a few minutes. Dates are UTC.
+- Last run is the date ScriptRunner last changed the script's usage file. ScriptRunner appears to write it only when the script runs (not confirmed in ScriptRunner's documentation), so treat it as the last run, give or take a few minutes.
+- Last-run dates are UTC calendar days. The script converts them to UTC itself, so the server, Java and Jira timezone settings don't change them. For instances far from UTC, a run near midnight local time can show as the day before or after, and "days since last run" can be off by one.
+- Other times in the report (the "Generated" time at the top and the run start/finish times at the bottom) use the server's timezone and show its label, for example GMT or EST.
 - No run counts or "days it ran": those need ScriptRunner's files to be opened, and this report never does that.
 - Usage only appears where ScriptRunner has written a usage file the report can match to a script. No match means unknown, not unused.
 - If the time limit was reached, re-run with a higher limit before relying on the "Leftover usage files" list.
